@@ -10,4 +10,6 @@ You can allow users to use their existing Google accounts in Kort.
 
 5) Copy the client secret and paste it into `googleClientSecret` in `app.js`.  DO NOT SHARE THIS KEY!
 
-6) Restart node and you should see a Google login button as an option.
+6) Set the first part of the `googleCallBackURL` based on your IP address or domain name.
+
+7) Restart node and you should see a Google login button as an option.
