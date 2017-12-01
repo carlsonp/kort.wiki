@@ -12,4 +12,6 @@ You can allow users to use their existing Google accounts in Kort.
 
 6) Set the first part of the `googleCallBackURL` based on your IP address or domain name.
 
-7) Restart node and you should see a Google login button as an option.
+7) On the Google site, click Library on the left navigation and search for 'Google+ Library'.  Click 'enable'.
+
+8) Restart node and you should see a Google login button as an option.
