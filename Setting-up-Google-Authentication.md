@@ -1,6 +1,6 @@
 You can allow users to use their existing Google accounts in Kort.
 
-1) Edit the `app.js` file and set `allowGoogleAuth` to `true`.
+1) Edit the `app.js` file and set `allowGoogleAuth` to `true` and set `allowUserRegistration` to `true`.
 
 2) Go to [https://console.developers.google.com](https://console.developers.google.com) and create a project.  Name it "Kort".  Search for "credentials" and use the dropdown to create both an API key and an OAuth Client ID.
 
