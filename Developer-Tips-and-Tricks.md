@@ -13,3 +13,11 @@ Use [eslint](https://eslint.org) to find stylistic and other code problems.  See
 ```
 ./node_modules/.bin/eslint .
 ```
+
+### Functional unit-testing with [Casperjs](http://casperjs.org)
+
+Run the following to run the test suite:
+
+```
+npm test
+```
