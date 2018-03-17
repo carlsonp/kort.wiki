@@ -21,3 +21,19 @@ Run the following to run the test suite:
 ```
 npm test
 ```
+
+### MongoDB management through a web UI
+
+Install [mongo-express](https://github.com/mongo-express/mongo-express) in the main kort folder:
+
+```
+npm install mongo-express
+```
+
+Start the app with:
+
+```
+node app.js
+```
+
+View the web UI via: [http://localhost:8081](http://localhost:8081)
