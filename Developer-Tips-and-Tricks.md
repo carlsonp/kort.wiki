@@ -37,3 +37,11 @@ node app.js
 ```
 
 View the web UI via: [http://localhost:8081](http://localhost:8081)
+
+### Docker
+
+Check if the Kort and Mongo containers are running:
+
+```
+sudo docker ps
+```
