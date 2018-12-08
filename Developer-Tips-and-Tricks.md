@@ -1,3 +1,7 @@
+## Mongoose
+
+The Mongoose NPM package provides the connectivity to MongoDB.  See [here for compatibility](http://mongoosejs.com/docs/compatibility.html) of Mongoose versions and MongoDB versions.  Right now with Mongoose 5.X it supports MongoDB 3.0+.
+
 ### nodemon
 
 Use `nodemon` to automatically restart the node.js server upon code changes.
