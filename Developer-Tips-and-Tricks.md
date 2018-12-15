@@ -56,6 +56,8 @@ Use a git tag with the appropriate version string.  Push the tag up to Github.  
 
 ### Publishing on npmjs.com
 
+https://www.npmjs.com/package/@carlsonp/kort
+
 ```
 npm login
 # where 123456 is the 2FA authenticator password
