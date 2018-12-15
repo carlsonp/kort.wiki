@@ -58,8 +58,13 @@ Use a git tag with the appropriate version string.  Push the tag up to Github.  
 
 https://www.npmjs.com/package/@carlsonp/kort
 
+Git checkout the appropriate branch or commit that we want to publish.
+
 ```
 npm login
-# where 123456 is the 2FA authenticator password
+```
+
+Where 123456 is the 2FA authenticator password
+```
 npm publish --access=public --otp=123456
 ```
