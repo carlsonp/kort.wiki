@@ -53,3 +53,11 @@ sudo docker ps
 ### Tagging and Creating Releases on Github
 
 Use a git tag with the appropriate version string.  Push the tag up to Github.  Go into the "releases" page and edit the entry to create a "full" release.  Upload the two zip files automatically created by Github from the previous tagging step.  If you only tag and not do the full release, download stats are not counted.
+
+### Publishing on npmjs.com
+
+```
+npm login
+# where 123456 is the 2FA authenticator password
+npm publish --access=public --otp=123456
+```
