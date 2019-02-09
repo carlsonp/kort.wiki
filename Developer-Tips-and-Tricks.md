@@ -68,3 +68,18 @@ Where 123456 is the 2FA authenticator password
 ```
 npm publish --access=public --otp=123456
 ```
+
+### Checking for package.json updates
+
+Utilize the [npm-check-updates](https://www.npmjs.com/package/npm-check-updates)
+package to update the `package.json` file.
+
+```
+ncu -a
+```
+
+Then run the following to install these updates packages.
+
+```
+npm update
+```
