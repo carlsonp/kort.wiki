@@ -42,6 +42,8 @@ node app.js
 
 View the web UI via: [http://localhost:8081](http://localhost:8081)
 
+Alternatively, [Robo3T](https://robomongo.org/) is a nice Open Source desktop client as well.
+
 ### Docker
 
 Check if the Kort and Mongo containers are running:
