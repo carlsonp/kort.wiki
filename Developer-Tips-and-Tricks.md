@@ -77,7 +77,8 @@ Utilize the [npm-check-updates](https://www.npmjs.com/package/npm-check-updates)
 package to update the `package.json` file.
 
 ```
-ncu -a
+npm install -g npm-check-updates
+ncu
 ```
 
 Then run the following to install these updates packages.
