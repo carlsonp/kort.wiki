@@ -79,10 +79,11 @@ package to update the `package.json` file.
 ```
 npm install -g npm-check-updates
 ncu
+ncu -u
 ```
 
 Then run the following to install these updates packages.
 
 ```
-npm update
+npm install
 ```
