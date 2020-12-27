@@ -1,4 +1,4 @@
-## Mongoose
+### Mongoose
 
 The Mongoose NPM package provides the connectivity to MongoDB.  See [here for compatibility](http://mongoosejs.com/docs/compatibility.html) of Mongoose versions and MongoDB versions.  Right now with Mongoose 5.X it supports MongoDB 3.0+.
 
@@ -16,6 +16,15 @@ Use [eslint](https://eslint.org) to find stylistic and other code problems.  See
 
 ```
 ./node_modules/.bin/eslint .
+```
+
+### Linting
+
+Leverage [Super Linter in offline-mode](https://github.com/github/super-linter/blob/master/docs/run-linter-locally.md) to
+check for code linting and format issues before it's run via Github actions.  It requires Docker.
+
+```
+docker run -e RUN_LOCAL=true -v ~/src/kort/:/tmp/lint/ github/super-linter
 ```
 
 ### Functional unit-testing with [Casperjs](http://casperjs.org)
