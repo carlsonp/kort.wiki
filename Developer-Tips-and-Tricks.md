@@ -63,7 +63,9 @@ sudo docker ps
 
 ### Making a Release
 
-Use a git tag with the appropriate version string.  Push the tag up to Github.  This will automatically create a release in Github and publish a release to npmjs.com via a Github action.
+Edit `package.json` and rev the version.
+
+Use a git tag with the appropriate version string (e.g. "v1.0.1").  Push the tag up to Github.  This will automatically create a release in Github and publish a release to npmjs.com via a Github action.
 
 https://www.npmjs.com/package/@carlsonp/kort
 
